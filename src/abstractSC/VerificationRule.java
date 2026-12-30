@@ -1,7 +1,10 @@
 package abstractSC;
 
 import java.util.function.Predicate;
-
+/************************************
+ *  Author: Tomasz Górski
+ *  e-mail: tomasz.gorski@ieee.org
+ ************************************/
 public final class VerificationRule {
     private Predicate<AbstractTransaction> ruleExpression;
 

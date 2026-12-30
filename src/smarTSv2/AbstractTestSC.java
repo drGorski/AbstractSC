@@ -2,7 +2,6 @@ package smarTSv2;
 
 import abstractSC.AbstractSC;
 import abstractSC.AbstractTransaction;
-
 import java.util.ArrayList;
 /************************************
  *  Author: Tomasz Górski

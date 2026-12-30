@@ -2,9 +2,11 @@ package actualContracts;
 
 import abstractSC.AbstractSC;
 import abstractSC.VerificationRule;
-
 import java.time.LocalDate;
-
+/************************************
+ *  Author: Tomasz Górski
+ *  e-mail: tomasz.gorski@ieee.org
+ ************************************/
 public class InsuranceConclusionSC extends AbstractSC {
     public InsuranceConclusionSC(){
         // Correct insurance contract date

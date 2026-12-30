@@ -2,7 +2,10 @@ package actualContracts;
 
 import abstractSC.AbstractSC;
 import abstractSC.VerificationRule;
-
+/************************************
+ *  Author: Tomasz Górski
+ *  e-mail: tomasz.gorski@ieee.org
+ ************************************/
 public class ExchangeEnergyInSC extends AbstractSC {
     public ExchangeEnergyInSC(){
         // SourceDiffersFromTarget

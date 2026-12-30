@@ -1,7 +1,6 @@
 package actualContracts;
 
 import abstractSC.AbstractTransaction;
-
 /************************************
  *  Author: Tomasz Górski
  *  e-mail: tomasz.gorski@ieee.org
